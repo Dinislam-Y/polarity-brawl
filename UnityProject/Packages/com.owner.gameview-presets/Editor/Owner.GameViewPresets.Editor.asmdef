@@ -1,0 +1,6 @@
+{
+  "name": "Owner.GameViewPresets.Editor",
+  "rootNamespace": "Owner.EditorTools",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

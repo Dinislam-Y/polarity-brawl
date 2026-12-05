@@ -1,0 +1,15 @@
+{
+  "name": "PolarityBrawl.Workshop.Editor",
+  "rootNamespace": "PolarityBrawl.Workshop.Editor",
+  "references": [
+    "PolarityBrawl.Authoring",
+    "PolarityBrawl.Core",
+    "PolarityBrawl.Runtime",
+    "Unity.Collections",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

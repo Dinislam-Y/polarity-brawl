@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "project": "UnityProject",
+  "description": "Fast polarity_brawl smoke: one EditMode + one PlayMode filter",
+  "unity": { "versionFromProject": true },
+  "suites": [
+    {
+      "id": "editmode-match-core",
+      "platform": "EditMode",
+      "filter": "PolarityBrawl.Tests.EditMode.MatchCoreEditModeTests",
+      "graphics": false,
+      "timeoutSeconds": 1200,
+      "silenceTimeoutSeconds": 300,
+      "minimumTestCount": 1,
+      "required": true,
+      "processIsolation": "suite"
+    },
+    {
+      "id": "playmode-ghost-battle",
+      "platform": "PlayMode",
+      "filter": "PolarityBrawl.Tests.PlayMode.GhostBattlePlayModeTests",
+      "graphics": true,
+      "timeoutSeconds": 1800,
+      "silenceTimeoutSeconds": 300,
+      "minimumTestCount": 1,
+      "required": true,
+      "processIsolation": "suite"
+    }
+  ]
+}

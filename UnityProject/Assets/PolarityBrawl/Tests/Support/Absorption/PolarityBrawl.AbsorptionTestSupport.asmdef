@@ -1,0 +1,24 @@
+{
+  "name": "PolarityBrawl.AbsorptionTestSupport",
+  "rootNamespace": "PolarityBrawl.Tests.Absorption",
+  "references": [
+    "PolarityBrawl.Runtime",
+    "PolarityBrawl.Authoring",
+    "PolarityBrawl.Core",
+    "UnityEngine.TestRunner",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

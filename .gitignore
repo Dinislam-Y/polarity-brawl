@@ -1,0 +1,71 @@
+.DS_Store
+
+# Local Codex/download workspaces and generated inspection output.
+.codex-tmp/
+outputs/
+
+# Local reference media and provenance; YouTube URLs remain in the main Bible.
+/references/
+
+# Generated builds and execution output. Required tracked authoring inputs stay tracked.
+/Builds/
+/artifacts/
+/output/
+/UnityProject/_agent/
+
+# Retired root-runtime and generated tooling state.
+node_modules/
+library/
+temp/
+build/
+profiles/
+native/
+local/
+
+# Blender autosave/backup files. Reviewed .blend deliverables stay tracked.
+*.blend1
+*.blend2
+*.blend@
+
+# Editor and local environment files.
+.env
+.env.*
+!.env.example
+*.log
+*.swp
+*~
+
+# Unity staging project generated/local state.
+/UnityProject/[Ll]ibrary/
+/UnityProject/[Tt]emp/
+/UnityProject/[Oo]bj/
+/UnityProject/[Ll]ogs/
+/UnityProject/[Uu]ser[Ss]ettings/
+/UnityProject/[Mm]emoryCaptures/
+/UnityProject/[Rr]ecordings/
+/UnityProject/Builds/
+/UnityProject/Build/
+/UnityProject/*.csproj
+/UnityProject/*.sln
+/UnityProject/*.slnx
+
+# Rejected legacy visual/evidence outputs.
+/docs/ui/warm-paper-handoff/
+/docs/release-candidate/ITEM_ARENA_ASSET_ACCEPTANCE_MANIFEST.md
+/docs/release-candidate/evidence/warm-paper-ui/
+/docs/release-candidate/evidence/responsive-ui/
+/docs/release-candidate/evidence/hub-halo-arena/
+/docs/release-candidate/evidence/reference-atlas/
+/docs/release-candidate/evidence/item-arena/
+# Editor-only Visual Map Admin working copy; regenerated from the selected source map.
+/UnityProject/Assets/PolarityBrawl/Editor/VisualMapAdminM4/
+/UnityProject/Assets/PolarityBrawl/Editor/VisualMapAdminM4.meta
+/archives/
+/_agent/
+/.playwright-mcp/
+
+# Python tooling caches
+__pycache__/
+*.pyc
+
+/[Rr]eferences/

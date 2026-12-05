@@ -1,0 +1,30 @@
+*.blend binary
+*.glb binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.xlsx binary
+*.zip binary
+
+# Unity serializes empty scalar fields with a trailing space. Preserve Unity's
+# output byte-for-byte and keep whitespace checks focused on hand-authored text.
+UnityProject/**/*.asset -whitespace
+UnityProject/**/*.meta -whitespace
+UnityProject/**/*.mat -whitespace
+UnityProject/**/*.prefab -whitespace
+UnityProject/**/*.unity -whitespace
+UnityProject/**/*.controller -whitespace
+UnityProject/**/*.anim -whitespace
+UnityProject/**/*.renderTexture -whitespace
+UnityProject/**/Original/*.txt -whitespace
+
+# Editor/test logs and generated reports are immutable evidence, not source.
+docs/unity-migration/evidence/** -whitespace
+
+*.sh text eol=lf
+*.zsh text eol=lf
+*.py text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.md text eol=lf

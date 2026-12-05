@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "test-plan.schema.json",
+  "title": "Unity test orchestrator plan (schemaVersion 1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "project", "unity", "suites"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "project": {
+      "type": "string",
+      "description": "Relative Unity project path inside the repo",
+      "pattern": "^(?!/)(?!\\.\\.?$)[^\\\\]+$"
+    },
+    "description": {"type": "string"},
+    "unity": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "versionFromProject": {"type": "boolean"},
+        "version": {
+          "type": "string",
+          "pattern": "^\\d+\\.\\d+\\.\\d+[abf]\\d+$"
+        }
+      }
+    },
+    "suites": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "platform", "filter", "graphics",
+                     "timeoutSeconds", "minimumTestCount"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"
+          },
+          "platform": {"enum": ["EditMode", "PlayMode"]},
+          "filter": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[A-Za-z0-9_.,:*() \\[\\]-]+$"
+          },
+          "graphics": {"type": "boolean"},
+          "timeoutSeconds": {"type": "number", "exclusiveMinimum": 0},
+          "silenceTimeoutSeconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "minimumTestCount": {"type": "integer", "minimum": 1},
+          "required": {"type": "boolean"},
+          "processIsolation": {"const": "suite"},
+          "allowedWarnings": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "maxRetries": {"type": "integer", "minimum": 0},
+          "durationRegressionFactor": {
+            "type": "number",
+            "exclusiveMinimum": 1
+          }
+        }
+      },
+      "uniqueItems": false
+    }
+  }
+}

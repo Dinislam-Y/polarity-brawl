@@ -1,0 +1,31 @@
+{
+  "name": "PolarityBrawl.EditModeTests",
+  "rootNamespace": "PolarityBrawl.Tests.EditMode",
+  "references": [
+    "PolarityBrawl.Core",
+    "PolarityBrawl.Authoring",
+    "PolarityBrawl.Runtime",
+    "PolarityBrawl.Editor.Validation",
+    "PolarityBrawl.Workshop.Editor",
+    "PolarityBrawl.VisualMapAdminM1.Editor",
+    "Unity.TextMeshPro",
+    "UnityEngine.TestRunner",
+    "UnityEditor.TestRunner",
+    "PolarityBrawl.AbsorptionTestSupport"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

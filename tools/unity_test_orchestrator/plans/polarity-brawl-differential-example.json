@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "project": "UnityProject",
+  "description": "Example differential plan: same suites on base and candidate",
+  "unity": { "versionFromProject": true },
+  "suites": [
+    {
+      "id": "editmode-match-core",
+      "platform": "EditMode",
+      "filter": "PolarityBrawl.Tests.EditMode.MatchCoreEditModeTests",
+      "graphics": false,
+      "timeoutSeconds": 1200,
+      "silenceTimeoutSeconds": 300,
+      "minimumTestCount": 1,
+      "required": true,
+      "processIsolation": "suite",
+      "durationRegressionFactor": 2.0
+    }
+  ]
+}

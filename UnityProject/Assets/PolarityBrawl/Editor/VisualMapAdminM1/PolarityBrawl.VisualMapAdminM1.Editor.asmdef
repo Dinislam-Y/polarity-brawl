@@ -1,0 +1,14 @@
+{
+  "name": "PolarityBrawl.VisualMapAdminM1.Editor",
+  "rootNamespace": "PolarityBrawl.VisualMapAdminM1.Editor",
+  "references": [
+    "PolarityBrawl.Workshop.Editor",
+    "PolarityBrawl.Authoring",
+    "PolarityBrawl.Core",
+    "PolarityBrawl.Runtime",
+    "Unity.TextMeshPro",
+    "Unity.ugui"
+  ],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
